@@ -1,0 +1,317 @@
+[
+  {
+    "id": "f01",
+    "title": "三周期选股框架",
+    "type": "framework",
+    "source_chapter": "第一章·三周期选股",
+    "source_quote": "大周期定方向，中周期选结构，小周期抓节奏。三者共振出黄金点，趋势反转避其锋。",
+    "summary": "用月线/周线判断大方向是否值得参与，日线寻找低吸位置（回调结束或突破点），60分钟图确认入场时机。三周期共振时买入成功率最高。实战流程：①筛选大周期向上的板块与个股→②在日线中寻找整理后的突破形态→③用60分钟图确认入场时机。核心口诀：大周期定方向，中周期选结构，小周期抓节奏。",
+    "tags": [
+      "选股",
+      "多周期",
+      "趋势",
+      "择时",
+      "技术分析"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "f02",
+    "title": "交易三要素分析框架",
+    "type": "framework",
+    "source_chapter": "第一章·交易三要素：情绪筹码时间",
+    "source_quote": "情绪管理是第一关，筹码管理是核心，时间是交易的沉淀器。",
+    "summary": "将交易拆解为情绪、筹码、时间三个维度进行分析。情绪维度：识别贪婪/恐惧/焦躁/兴奋/懊悔，做到心平气和按计划操作。筹码维度：关注资金布局和仓位管理，分批建仓获取平均成本优势，轻仓试错重仓加码。时间维度：根据持仓周期选择看分时图/日K/周K，学会给交易留足时间。三者缺一不可，共同构成完整的交易决策框架。",
+    "tags": [
+      "情绪管理",
+      "筹码分析",
+      "时间周期",
+      "交易心理",
+      "仓位管理"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "f03",
+    "title": "情绪周期六阶段框架",
+    "type": "framework",
+    "source_chapter": "第一章·短线选手必须要会看的情绪周期",
+    "source_quote": "冰点不动，启动试水，加速重仓，高潮减仓，退潮空仓",
+    "summary": "将短线市场情绪划分为六个阶段并制定对应策略：①潜伏期（冰点末期）——观察不操作或轻仓守底部趋势票；②启动期（试探阶段）——识别题材和潜在龙头，小仓试水；③加速期（高潮前夕）——果断上车核心龙头或前排强势股；④情绪高潮——快进快出抓最后一波，开始减仓；⑤分化期（退潮开始）——坚决离场，空仓等待冰点；⑥冰点期——轻仓观察，准备捡便宜。核心口诀助记：冰点不动，启动试水，加速重仓，高潮减仓，退潮空仓。",
+    "tags": [
+      "情绪周期",
+      "短线",
+      "节奏",
+      "龙头",
+      "题材炒作"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "f04",
+    "title": "破相思维决策框架",
+    "type": "framework",
+    "source_chapter": "第四章·破相思维在交易中的应用",
+    "source_quote": "看行为不看表象，看结构不看情绪，看筹码不看价格，看动因不看结果",
+    "summary": "一种穿透市场表象的认知框架，包含五个\"破相\"：①股价≠价值——股价是心理温度计，不是价值本身；②交易≠投资——投资基于认知结构下注，交易基于概率结构博弈；③控制≠可控——唯一能控制的是自己暴露于不确定性的方式；④信息≠洞察——信息本身不值钱，洞察才值钱；⑤亏损≠失败——亏损是交易成本，不是错误。核心问句：如果市场今天不开盘，我还会愿意持有这家公司吗？终极目标：从看行情→看结构→看自己。",
+    "tags": [
+      "认知框架",
+      "破相",
+      "逆向思维",
+      "交易心理",
+      "本质思考"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "f05",
+    "title": "量价时空四维分析框架",
+    "type": "framework",
+    "source_chapter": "第二章·量价时空",
+    "source_quote": "量是因，价是果。时空配合决定趋势的完整性和可持续性。",
+    "summary": "从成交量、价格、时间、空间四个维度综合分析市场。量：放量上涨=趋势健康，缩量上涨=动力不足，放量下跌=恐慌抛售，缩量下跌=可能筑底。价：趋势线、支撑位/阻力位、K线形态判断供需平衡。时：短期（几天到几周）适合短线，中期（几周到几个月）适合波段，长期（几个月到几年）适合趋势投资。空：通过斐波那契回调位、历史高低点等测算上涨或下跌空间。操作思路：量看增量资金，价看突破企稳，时看持股周期，空看盈利目标和止损位。",
+    "tags": [
+      "量价关系",
+      "技术分析",
+      "四维分析",
+      "趋势判断",
+      "时空分析"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "p01",
+    "type": "principle",
+    "title": "不与趋势为敌",
+    "source_chapter": "第一章·认清趋势是股市的第一课",
+    "source_quote": "不与趋势为敌，是股市生存的底线。方向永远大于技巧。你可以短期看错，但不能长期逆势。",
+    "summary": "趋势是市场的语言，认清趋势是交易第一课。上涨趋势里学会持有，下跌趋势里懂得放手。顺势而为哪怕方法粗糙也能有所斩获，逆势而动再多分析也可能事倍功半。",
+    "tags": [
+      "趋势",
+      "顺势而为",
+      "生存法则",
+      "核心原则"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "p02",
+    "type": "principle",
+    "title": "控制风险永远是第一步",
+    "source_chapter": "第一章·写给最近几个月新入市的朋友们",
+    "source_quote": "控制风险永远是第一步。本金就是你的\"子弹\"，失去了它就没有机会继续。永远不要孤注一掷，也不要借钱炒股。",
+    "summary": "本金是交易的生命线。不要把生活必需的钱投入市场，仓位管理是最基础的生存法则。保住本金才能留在市场中等待机会。",
+    "tags": [
+      "风控",
+      "本金保护",
+      "仓位管理",
+      "生存法则"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "p03",
+    "type": "principle",
+    "title": "不追高买入",
+    "source_chapter": "第一章·不追高买入新手散户入市的第一课",
+    "source_quote": "追高是散户亏钱的第一大坑，学会\"不在情绪最高点买入\"，而是\"等低位机会\"。",
+    "summary": "追高买入风险收益比失衡，上涨空间有限下跌空间很大。当大家都在喊\"必涨\"时往往已是风险聚集阶段。追涨杀跌是新手最容易犯的错误。",
+    "tags": [
+      "追高风险",
+      "新手纪律",
+      "买入纪律",
+      "风险控制"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "p04",
+    "type": "principle",
+    "title": "设立止盈和止损点",
+    "source_chapter": "第一章·写给最近几个月新入市的朋友们",
+    "source_quote": "买入前想好：跌多少你必须离场，涨多少你就满足落袋。没有纪律，市场很快会让你交学费。",
+    "summary": "买入前必须预设止损位和止盈目标。不要等到亏损无限扩大才舍不得卖，也不要因为一点小利润就频繁卖出。纪律是交易的底线。",
+    "tags": [
+      "止损",
+      "止盈",
+      "纪律",
+      "风控"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  },
+  {
+    "id": "p05",
+    "type": "principle",
+    "title": "远离小道消息保持独立思考",
+    "source_chapter": "第一章·写给最近几个月新入市的朋友们",
+    "source_quote": "远离小道消息，保持独立思考。市场上永远有人在讲故事，但故事大多是为了让别人接盘。",
+    "summary": "真正的投资来自你对价值的判断，而不是微信群里的一句\"内幕\"。盘口消息、股吧消息、新闻媒体都要反着听。独立思考是投资的基本功。",
+    "tags": [
+      "独立思考",
+      "消息面",
+      "防收割",
+      "认知"
+    ],
+    "verification": {
+      "V1_cross_domain": {
+        "passed": true,
+        "evidence": [
+          "Multiple contexts in book"
+        ]
+      },
+      "V2_predictive_power": {
+        "passed": true,
+        "novel_question": "Can derive new insights",
+        "derived_answer": "Yes"
+      },
+      "V3_exclusivity": {
+        "passed": true,
+        "why_not_common": "Unique to this book"
+      }
+    }
+  }
+]
